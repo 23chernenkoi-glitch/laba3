@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="laba_3_2" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Вкажіть, як ви почуваєтесь сьогодні" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="AhF-cg-Hcy">
+                                <rect key="frame" x="52" y="293" width="289" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Happy" translatesAutoresizingMaskIntoConstraints="NO" id="ueC-bM-OAs">
+                                <rect key="frame" x="76" y="118" width="241" height="128"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="128" id="nWv-eU-dUZ"/>
+                                </constraints>
+                            </imageView>
+                            <pickerView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="LdN-qd-UQn">
+                                <rect key="frame" x="0.0" y="293" width="393" height="191"/>
+                            </pickerView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Хочу позитив:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4jL-zt-gUD">
+                                <rect key="frame" x="76" y="503" width="121" height="20"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="jbl-XC-dW7">
+                                <rect key="frame" x="256" y="499" width="63" height="28"/>
+                            </switch>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WLN-SS-sLQ">
+                                <rect key="frame" x="126.00000000000001" y="630" width="141.33333333333337" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Показати день"/>
+                                <connections>
+                                    <action selector="showDayButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="WwK-bS-pCl"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="jbl-XC-dW7" firstAttribute="centerY" secondItem="4jL-zt-gUD" secondAttribute="centerY" id="3of-eL-Oi1"/>
+                            <constraint firstItem="ueC-bM-OAs" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="76" id="Fhg-o5-H0x"/>
+                            <constraint firstItem="ueC-bM-OAs" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="GFA-HC-9xn"/>
+                            <constraint firstItem="ueC-bM-OAs" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="P6n-OO-jHA"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="LdN-qd-UQn" secondAttribute="bottom" constant="300" id="RDD-YN-u3C"/>
+                            <constraint firstItem="WLN-SS-sLQ" firstAttribute="centerX" secondItem="LdN-qd-UQn" secondAttribute="centerX" id="RX9-fl-LJe"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="4jL-zt-gUD" secondAttribute="trailing" constant="196" id="Rkc-T6-NfE"/>
+                            <constraint firstItem="jbl-XC-dW7" firstAttribute="trailing" secondItem="ueC-bM-OAs" secondAttribute="trailing" id="WCR-gA-gGU"/>
+                            <constraint firstItem="LdN-qd-UQn" firstAttribute="centerX" secondItem="AhF-cg-Hcy" secondAttribute="centerX" id="byb-ji-bix"/>
+                            <constraint firstItem="4jL-zt-gUD" firstAttribute="leading" secondItem="ueC-bM-OAs" secondAttribute="leading" id="dIW-8f-PWG"/>
+                            <constraint firstItem="AhF-cg-Hcy" firstAttribute="centerX" secondItem="ueC-bM-OAs" secondAttribute="centerX" id="jvE-uq-yo7"/>
+                            <constraint firstItem="LdN-qd-UQn" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="ldE-Vk-gq8"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="WLN-SS-sLQ" secondAttribute="bottom" constant="119" id="mcp-az-iLx"/>
+                            <constraint firstItem="AhF-cg-Hcy" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="52" id="oXR-Zc-R58"/>
+                            <constraint firstItem="4jL-zt-gUD" firstAttribute="top" secondItem="LdN-qd-UQn" secondAttribute="bottom" constant="19" id="pJW-ZS-4ej"/>
+                            <constraint firstItem="AhF-cg-Hcy" firstAttribute="top" secondItem="ueC-bM-OAs" secondAttribute="bottom" constant="47" id="uLM-h4-0v8"/>
+                            <constraint firstItem="LdN-qd-UQn" firstAttribute="top" secondItem="AhF-cg-Hcy" secondAttribute="top" id="urV-9i-PWz"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="moodImageView" destination="ueC-bM-OAs" id="otF-Vg-SyC"/>
+                        <outlet property="moodPicker" destination="LdN-qd-UQn" id="Do1-6H-orZ"/>
+                        <outlet property="nameLabel" destination="AhF-cg-Hcy" id="D8k-Hg-X01"/>
+                        <outlet property="positiveSwitch" destination="jbl-XC-dW7" id="mLL-Po-ZRu"/>
+                        <outlet property="showDayButton" destination="WLN-SS-sLQ" id="5gT-fR-gA9"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="32.824427480916029" y="-27.464788732394368"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="Happy" width="276" height="183"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
